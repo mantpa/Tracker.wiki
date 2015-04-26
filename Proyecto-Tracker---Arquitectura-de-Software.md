@@ -57,7 +57,7 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS003</td></tr>
-	<tr><td colspan="2"><b>Descripción </b>xxxx</td></tr>
+	<tr><td colspan="2"><b>Descripción </b>La visualización de los productos relevante para el usuario en el sitio, debe hacerse en menos de 1 segundo al momento de que el sistema conosca su comportamiento.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Usuarios del sitio</td></tr>
