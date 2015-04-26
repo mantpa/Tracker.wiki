@@ -21,6 +21,18 @@ Este proyecto tiene varios participantes interesados en su desarrollo y desde va
 
 # Atributos de Calidad
 
+**Escenario**	
+Descripción:	
+Afecta:	
+**Validación del Escenario**	
+Origen del Estímulo:	
+Estímulo:
+Entorno:
+Artefacto:
+Respuesta:
+Medida de la Respuesta:
+Justificación:	
+
 # Requerimientos Funcionales
 
 # Restricciones
