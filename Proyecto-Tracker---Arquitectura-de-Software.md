@@ -21,17 +21,17 @@ Este proyecto tiene varios participantes interesados en su desarrollo y desde va
 
 # Atributos de Calidad
 
-**Escenario**	
-Descripción:	
-Afecta:	
+**Escenario QAS001**	
+Descripción: Durante la navegación normal de un usuario del sitio, consulta de productos, agregar al carrito de compras y/o compras de los mismo, el sistema debe caputar la información relevante del comportamiento del usuario, sin afectar la navegabilidad y los tiempos de respuesta del sitio.	
+Afecta:	Performance
 **Validación del Escenario**	
-Origen del Estímulo:	
-Estímulo:
-Entorno:
-Artefacto:
-Respuesta:
-Medida de la Respuesta:
-Justificación:	
+Origen del Estímulo: Usuarios del sitio
+Estímulo: Consulta de productos, Agregar productos al carrito, Compra de productos.
+Entorno: Operación normal
+Artefacto: Componente de captura
+Respuesta: Captura y almacenamiento del comportamiento de navegación del usuario.
+Medida de la Respuesta: El desempeño del sitio no se debe ser afectado en tiempos de respuesta y navegabilidad.
+Justificación: Es importante que la experiencia de navegabilidad y respuesta del sitio por parte de un usuario no cambie al momento de agregarle los scripts de captura. Para el usuario, este proceso debe ser trasparente, ya que esta en juego la reputación del sitio.
 
 # Requerimientos Funcionales
 
