@@ -82,9 +82,41 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 	<tr><td><b>Artefacto</b></td><td>Componente de analisis de información</td></tr>
 	<tr><td><b>Respuesta</b></td><td>Construir con la información de navegación capturada la información de interes para el usuario que esta navegando.</td></tr>
 	<tr><td><b>Medida de la Respuesta</b></td><td>Este análisis se debe realiar en menos de 1 segundo de tal forma que para el siguiente paso de navegación del usuario se pueda ir presentando la información de instares obtenida</td></tr>
-	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interes de su navegación lo antes posible para estimular la posible venta del sitio.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interés de su navegación lo antes posible para estimular la posible venta del sitio.</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
+</table>
+
+<table>
+	<tr><td colspan="2"><b>Escenario </b>QAS008</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Cuando se cumplan los criterios de envio de correo remarketing, se debe programar y enviar el correo a los usuarios que corresponda con la informacion de interes que se tenga para los criterios cumplidos.</td></tr>
+	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
+	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Criterios de envio de correo cumplidos</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Criterios de envio de correo cumplidos.</td></tr>
+	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de programación y envío de correos</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Programación y envío del correo remarketing al usuario que corresponda.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Se debe enviar el correo al usuario.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>Es importante que el usuario reciba informacion de interes por correo remarketing teniendo en cuenta que se han cumplido los criterios definidos por el administrador del sistema, buscando con esto estimular posibles ventas en el sitio.</td></tr>
+	<tr><td><b>Importancia</b></td><td>Medium</td></tr>
+	<tr><td><b>Dif. Técnica</b></td><td>Medium</td></tr>
+</table>
+
+<table>
+	<tr><td colspan="2"><b>Escenario </b>QAS009</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Cuando se tenga informacion de interes para mostrar a un usuario en el sitio web, se debe utilizar la plantilla que se haya definido con el administrador del sitio web y se debe visualizar donde se establecio y cumpliendo con los criterios de filtros de la información que se hayan definido (Productos nuevos, vistos por otros usuarios, mas vendidos, etc).</td></tr>
+	<tr><td><b>Afecta</b></td><td>Usabilidad</td></tr>
+	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Navegación de usuarios del sitio</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Resultado de información para mostrar en la página que navega el usuario</td></tr>
+	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de visualización de información de interes al usuario en el sitio web.</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Debe utilizarce la plantilla de presentación de los productos que se haya indicado por el administrador del sitio, se debe mostrar en el lugar indicado por el administrador.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Se debe pintar esta información junto con el resto de la información de la pagina sin afectar la navegación del usuario ni la presentación de la página.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le presente la información de interes que corresponda con la pagina que esta visualizando y que esta cumpla con los criterios predefinidos por el administrador del sistema, tanto de tipo de informacion como de plantillas y posicion dentro de la pagina donde se deben mostrar. Esto con el proposito de estimular a posibles ventas en el sitio.</td></tr>
+	<tr><td><b>Importancia</b></td><td>High</td></tr>
+	<tr><td><b>Dif. Técnica</b></td><td>Medium</td></tr>
 </table>
 
 # Requerimientos Funcionales
