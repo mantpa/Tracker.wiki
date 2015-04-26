@@ -1,2 +1,5 @@
 Welcome to the Tracker wiki!
-<table><tr><td>tabla</td><td>prueba</td></tr></table>
+
+
+<table>
+<tr><td colspan="2"><b>Escenario </b>xxxx</td></tr></table>
