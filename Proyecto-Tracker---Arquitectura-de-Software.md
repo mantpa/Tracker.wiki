@@ -1,3 +1,9 @@
+# Equipo de Trabajo
+
+* Ingeniero Jose Rafael Barraza Di Filippo
+* Ingeniero Manuel Antonio Patiño Buelvas
+* Ingeniero Juan David Yepes Gonzáles
+
 # Contexto del Problema
 El sistema debe poder capturar el comportamiento de navegación que realiza un usuario en un sitio web, incluso para usuarios anónimos. Lo ideal es que en algún momento se pueda llegar a asociar todo el rastro que se tiene de una navegación con una dirección de correo, para poder determinar a futuro con esta data el comportamiento del usuario y sus intereses y poder llegar a definir un "perfil" para él.
 
