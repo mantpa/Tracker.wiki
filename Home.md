@@ -13,4 +13,6 @@ Welcome to the Tracker wiki!
 <tr><td><b>Respuesta</b></td><td>xxx</td></tr>
 <tr><td><b>Medida de la Respuesta</b></td><td>xxx</td></tr>
 <tr><td colspan="2"><b>Justificación </b>xxxx</td></tr>
+<tr><td><b>Importancia</b></td><td>xxx</td></tr>
+<tr><td><b>Dificultad técnica</b></td><td>xxx</td></tr>
 </table>
