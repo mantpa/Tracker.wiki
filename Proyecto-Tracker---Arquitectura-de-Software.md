@@ -9,7 +9,7 @@ El sistema debe poder capturar el comportamiento de navegación que realiza un u
 
 Igual se debe brindar una experiencia de navegación “dinámica” al usuario. Dinámica en el sentido que la información que va visualizando el usuario en el sitio está definida por el perfil que se ha logrado definir de él por rastros anteriores y además poder ofrecer periódicamente vía correo electrónico información de interés a ese usuario.
 
-En la [Figura 1](https://docs.google.com/a/jwj-system.com/file/d/0BzuapDBlgU1JdmdMTWRUcE13STA/edit){target="_blank"} se puede visualizar el levantamiento de las actividades que se desean realizar para cumplir las metas trazadas del proyecto.
+En la [Figura 1](https://docs.google.com/a/jwj-system.com/file/d/0BzuapDBlgU1JdmdMTWRUcE13STA/edit) se puede visualizar el levantamiento de las actividades que se desean realizar para cumplir las metas trazadas del proyecto.
 
 # Key Players
 
@@ -21,17 +21,7 @@ Este proyecto tiene varios participantes interesados en su desarrollo y desde va
 
 # Atributos de Calidad
 
-**Escenario QAS001**	
-_**Descripción:**_ Durante la navegación normal de un usuario del sitio, consulta de productos, agregar al carrito de compras y/o compras de los mismo, el sistema debe caputar la información relevante del comportamiento del usuario, sin afectar la navegabilidad y los tiempos de respuesta del sitio.	
-Afecta:	Performance
-**Validación del Escenario.**	
-_**Origen del Estímulo:**_ Usuarios del sitio.
-_**Estímulo:**_ Consulta de productos, Agregar productos al carrito, Compra de productos.
-_**Entorno:**_ Operación normal.
-_**Artefacto:**_ Componente de captura.
-_**Respuesta:**_ Captura y almacenamiento del comportamiento de navegación del usuario.
-_**Medida de la Respuesta:**_ El desempeño del sitio no se debe ser afectado en tiempos de respuesta y navegabilidad.
-_**Justificación:**_ Es importante que la experiencia de navegabilidad y respuesta del sitio por parte de un usuario no cambie al momento de agregarle los scripts de captura. Para el usuario, este proceso debe ser trasparente, ya que esta en juego la reputación del sitio.
+Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos de calidad que están direccionados  con los objetivos del proyecto.
 
 # Requerimientos Funcionales
 
