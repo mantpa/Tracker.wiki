@@ -6,7 +6,7 @@ Igual se debe brindar una experiencia de navegación “dinámica” al usuario.
 En la Figura 1 se puede visualizar el levantamiento de las actividades que se desean realizar para cumplir las metas trazadas del proyecto.
 
 Figura 1. Visual story map del proyecto Tracker
-![Visual story map del proyecto Tracker](https://drive.google.com/open?id=0BzuapDBlgU1JdmdMTWRUcE13STA&authuser=0)
+![Visual story map del proyecto Tracker](https://drive.google.com/file/d/0BzuapDBlgU1JdmdMTWRUcE13STA/view?usp=sharing)
 
 # Key Players
 
