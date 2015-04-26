@@ -3,6 +3,11 @@ El sistema debe poder capturar el comportamiento de navegación que realiza un u
 
 Igual se debe brindar una experiencia de navegación “dinámica” al usuario. Dinámica en el sentido que la información que va visualizando el usuario en el sitio está definida por el perfil que se ha logrado definir de él por rastros anteriores y además poder ofrecer periódicamente vía correo electrónico información de interés a ese usuario.
 
+En la Figura 1 se puede visualizar el levantamiento de las actividades que se desean realizar para cumplir las metas trazadas del proyecto.
+
+Figura 1. Visual story map del proyecto Tracker
+![Visual story map del proyecto Tracker](https://drive.google.com/open?id=0BzuapDBlgU1JdmdMTWRUcE13STA&authuser=0)
+
 # Key Players
 
 # Atributos de Calidad
