@@ -29,7 +29,7 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>	
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Usuarios del sitio</td></tr>
-	<tr><td><b>Estímulo</b></td><td>"Consulta de productos, Agregar productos al carrito, Compra de productos."</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Consulta de productos, Agregar productos al carrito, Compra de productos.</td></tr>
 	<tr><td><b>Entorno</b></td><td>Operación normal</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
 	<tr><td><b>Respuesta</b></td><td>captura y almacenamiento del comportamiento de navegación del usuario</td></tr>
@@ -45,7 +45,7 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Usuarios del sitio</td></tr>
-	<tr><td><b>Estímulo</b></td><td>"Consulta de productos, Agregar productos al carrito, Compra de productos."</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Consulta de productos, Agregar productos al carrito, Compra de productos.</td></tr>
 	<tr><td><b>Entorno</b></td><td>Alta concurrencia de usuarios</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
 	<tr><td><b>Respuesta</b></td><td>Captura y almacenamiento del comportamiento de navegación del usuario</td></tr>
@@ -61,7 +61,7 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Usuarios del sitio</td></tr>
-	<tr><td><b>Estímulo</b></td><td>"Consulta de productos, Agregar productos al carrito, Compra de productos."</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Consulta de productos, Agregar productos al carrito, Compra de productos.</td></tr>
 	<tr><td><b>Entorno</b></td><td>"Operación normal, Alta concurrencia de usuarios"</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de análisis de datos</td></tr>
 	<tr><td><b>Respuesta</b></td><td>Visualización de productos de interés para el usuario</td></tr>
@@ -76,7 +76,7 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 <table>
 	<tr><td colspan="2"><b>Historia de Usuario </b>HU001</td></tr>
 	<tr><td colspan="2"><b>Nombre: </b>Rastrear informacion de navegacion</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>"Yo como dueño de un sitio web quiero guardar la información del comportamiento de navegación del usuario para ser analizada posteriormente y en base a esta poder ofrecer una mejor experiencia de usuario y me ayuda a la toma de decisiones comerciales."</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Yo como dueño de un sitio web quiero guardar la información del comportamiento de navegación del usuario para ser analizada posteriormente y en base a esta poder ofrecer una mejor experiencia de usuario y me ayuda a la toma de decisiones comerciales.</td></tr>
 	<tr><td><b>Prioridad</b></td><td>Alta</td></tr>
 	<tr><td><b>Impacto</b></td><td>Alta</td></tr>
 	<tr><td><b>Talla</b></td><td>L</td></tr>
