@@ -4,7 +4,7 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS001</td></tr>
-	<tr><td colspan="2"><b>: </b>Durante la navegación normal de un usuario del sitio, consulta de productos, agregar al carrito de compras y/o compras de los mismo, el sistema debe caputar la información relevante del comportamiento del usuario, sin afectar la navegabilidad y los tiempos de respuesta del sitio.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Durante la navegación normal de un usuario del sitio, consulta de productos, agregar al carrito de compras y/o compras de los mismo, el sistema debe caputar la información relevante del comportamiento del usuario, sin afectar la navegabilidad y los tiempos de respuesta del sitio.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>	
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Usuarios del sitio</td></tr>
