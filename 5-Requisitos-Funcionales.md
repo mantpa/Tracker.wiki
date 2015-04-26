@@ -1,4 +1,4 @@
-# Requisitos Funcionales
+# Requisitos funcionales
 
 <table>
 	<tr><td colspan="2"><b>Historia de Usuario </b>HU001</td></tr>
