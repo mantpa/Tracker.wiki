@@ -1,4 +1,4 @@
-# Atributos de Calidad
+# Atributos de calidad
 
 Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos de calidad que están direccionados  con los objetivos del proyecto.
 
