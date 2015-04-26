@@ -22,16 +22,16 @@ Este proyecto tiene varios participantes interesados en su desarrollo y desde va
 # Atributos de Calidad
 
 **Escenario QAS001**	
-Descripción: Durante la navegación normal de un usuario del sitio, consulta de productos, agregar al carrito de compras y/o compras de los mismo, el sistema debe caputar la información relevante del comportamiento del usuario, sin afectar la navegabilidad y los tiempos de respuesta del sitio.	
+_**Descripción:**_ Durante la navegación normal de un usuario del sitio, consulta de productos, agregar al carrito de compras y/o compras de los mismo, el sistema debe caputar la información relevante del comportamiento del usuario, sin afectar la navegabilidad y los tiempos de respuesta del sitio.	
 Afecta:	Performance
-**Validación del Escenario**	
-Origen del Estímulo: Usuarios del sitio
-Estímulo: Consulta de productos, Agregar productos al carrito, Compra de productos.
-Entorno: Operación normal
-Artefacto: Componente de captura
-Respuesta: Captura y almacenamiento del comportamiento de navegación del usuario.
-Medida de la Respuesta: El desempeño del sitio no se debe ser afectado en tiempos de respuesta y navegabilidad.
-Justificación: Es importante que la experiencia de navegabilidad y respuesta del sitio por parte de un usuario no cambie al momento de agregarle los scripts de captura. Para el usuario, este proceso debe ser trasparente, ya que esta en juego la reputación del sitio.
+**Validación del Escenario.**	
+_**Origen del Estímulo:**_ Usuarios del sitio
+_**Estímulo:**_ Consulta de productos, Agregar productos al carrito, Compra de productos.
+_**Entorno:**_ Operación normal
+_**Artefacto:**_ Componente de captura
+_**Respuesta:**_ Captura y almacenamiento del comportamiento de navegación del usuario.
+_**Medida de la Respuesta:**_ El desempeño del sitio no se debe ser afectado en tiempos de respuesta y navegabilidad.
+_**Justificación:**_ Es importante que la experiencia de navegabilidad y respuesta del sitio por parte de un usuario no cambie al momento de agregarle los scripts de captura. Para el usuario, este proceso debe ser trasparente, ya que esta en juego la reputación del sitio.
 
 # Requerimientos Funcionales
 
