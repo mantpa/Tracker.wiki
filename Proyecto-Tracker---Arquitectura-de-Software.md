@@ -23,6 +23,54 @@ Este proyecto tiene varios participantes interesados en su desarrollo y desde va
 
 Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos de calidad que están direccionados  con los objetivos del proyecto.
 
+<table>
+	<tr><td colspan="2"><b>Escenario </b>QAS001</td></tr>
+	<tr><td colspan="2"><b>Descripción </b>Durante la navegación normal de un usuario del sitio, consulta de productos, agregar al carrito de compras y/o compras de los mismo, el sistema debe caputar la información relevante del comportamiento del usuario, sin afectar la navegabilidad y los tiempos de respuesta del sitio.</td></tr>
+	<tr><td><b>Afecta</b></td><td>Performance</td></tr>	
+	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Usuarios del sitio</td></tr>
+	<tr><td><b>Estímulo</b></td><td>"Consulta de productos, Agregar productos al carrito, Compra de productos."</td></tr>
+	<tr><td><b>Entorno</b></td><td>Operación normal</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
+	<tr><td><b>Respuesta</b></td><td>captura y almacenamiento del comportamiento de navegación del usuario</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>El desempeño del sitio no se debe ser afectado en tiempos de respuesta y navegabilidad.</td></tr>
+	<tr><td colspan="2"><b>Justificación </b>Es importante que la experiencia de navegabilidad y respuesta del sitio por parte de un usuario no cambie al momento de agregarle los scripts de captura. Para el usuario, este proceso debe ser trasparente, ya que esta en juego la reputación del sitio.</td></tr>
+	<tr><td><b>Importancia</b></td><td>High</td></tr>
+	<tr><td><b>Difcultad Técnica</b></td><td>Medium</td></tr>
+</table>
+
+<table>
+	<tr><td colspan="2"><b>Escenario </b>QAS002</td></tr>
+	<tr><td colspan="2"><b>Descripción </b>En temporadas de promociones cuando el sitio tiene una alta concurrencia de usuarios, el sistema debe ser capaz de capturar toda la información del comportamiento del usuario, consulta de productos, agregar al carrito de compras y/o compras de los mismo, en menos de 1 segundo.</td></tr>
+	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
+	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Usuarios del sitio</td></tr>
+	<tr><td><b>Estímulo</b></td><td>"Consulta de productos, Agregar productos al carrito, Compra de productos."</td></tr>
+	<tr><td><b>Entorno</b></td><td>Alta concurrencia de usuarios</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Captura y almacenamiento del comportamiento de navegación del usuario</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Captura de la información del comportamiento de navegación del usuario en menos de 1 segundo.</td></tr>
+	<tr><td colspan="2"><b>Justificación </b>El objetivo del sistema es capturar los hábitos de navegación de los usuarios dentro de un sitio, sobretodo en temporadas de promociones donde hay tasas mas altas de usuarios y donde más información de navegación se puede capurar para los análisis posteriores.</td></tr>
+	<tr><td><b>Importancia</b></td><td>High</td></tr>
+	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
+</table>
+
+<table>
+	<tr><td colspan="2"><b>Escenario </b>QAS003</td></tr>
+	<tr><td colspan="2"><b>Descripción </b>xxxx</td></tr>
+	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
+	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Usuarios del sitio</td></tr>
+	<tr><td><b>Estímulo</b></td><td>"Consulta de productos, Agregar productos al carrito, Compra de productos."</td></tr>
+	<tr><td><b>Entorno</b></td><td>"Operación normal, Alta concurrencia de usuarios"</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de análisis de datos</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Visualización de productos de interés para el usuario</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>La visualización de estos productos debe hacerse en menos de 1 segundo luego de hacer captura la información de navegación.</td></tr>
+	<tr><td colspan="2"><b>Justificación </b>Mientras el usuario va navegando dentro del sitio, el sistema debe estar e la capacidad de ofrecerle información de interés rapidamente sobre productos relacionados a sus intereses con el fin de ofrecerle una experiencia más personalizada en tiempo real.</td></tr>
+	<tr><td><b>Importancia</b></td><td>High</td></tr>
+	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
+</table>
+
 # Requerimientos Funcionales
 
 # Restricciones
