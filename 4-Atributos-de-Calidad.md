@@ -84,16 +84,16 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS006</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>XXXX.</td></tr>
-	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Cuando un usuario navega en un sitio y se envia la informacion de la navegacion a la central, se debe validar que el sitio este registrado y que el identificador si corresponda al sitio.</td></tr>
+	<tr><td><b>Afecta</b></td><td>Seguridad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
-	<tr><td><b>Origen del Estímulo</b></td><td>Captura de información</td></tr>
-	<tr><td><b>Estímulo</b></td><td>Consulta de productos, Agregar productos al carrito, Compra de productos.</td></tr>
-	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
-	<tr><td><b>Artefacto</b></td><td>Componente de analisis de información</td></tr>
-	<tr><td><b>Respuesta</b></td><td>XXX.</td></tr>
-	<tr><td><b>Medida de la Respuesta</b></td><td>XXX</td></tr>
-	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interés de su navegación lo antes posible para estimular la posible venta del sitio.</td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Sitio no autorizado</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Ingreso de informacion desde un sitio no autorizado.</td></tr>
+	<tr><td><b>Entorno</b></td><td>Operacion normal</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Bloquear el acceso a los servicios desde sitios no autorizados.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Debe existir 0 registros de navegación de sitios diferentes a los registrados.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>Es importante que el sistema valide que solo se tenga acceso a los servicios desde sitios registrados, y que no se pueda suplantar los sitios, a traves de la validacion del identificador que se envia en el script. Esto permite entregar a los sitios informacion veraz de la navegacion del usuario..</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
 </table>
