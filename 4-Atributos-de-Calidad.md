@@ -51,6 +51,54 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 </table>
 
 <table>
+	<tr><td colspan="2"><b>Escenario </b>QAS004</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>El administrador del sitio realiza la instalación del componente de captura a través de la inserción de un script en los encabezados del sitio web.</td></tr>
+	<tr><td><b>Afecta</b></td><td>Portabilidad</td></tr>
+	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Administrador del sitio web</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Inserción del script del componente de rastreo en el sitio web.</td></tr>
+	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
+	<tr><td><b>Respuesta</b></td><td>El componente de rastreo finaliza su instalación y se activa la captura y almacenamiento del comportamiento de navegación del usuario.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Instalación del componente de captura no importando la tecnologia que se utilice en el sitio web.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>El objetivo del componente de captura es poder instalarse en cualquier sitio web no importando la tecnologia o los frameworks utilizados para crearlo.</td></tr>
+	<tr><td><b>Importancia</b></td><td>High</td></tr>
+	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
+</table>
+
+<table>
+	<tr><td colspan="2"><b>Escenario </b>QAS005</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>En caso de que exista una falla en la recolección de los datos de navegación el sistema debe ser capaz de detectar la falla y levantar un servicio alterno para guardar la información de la navegación del usuario.</td></tr>
+	<tr><td><b>Afecta</b></td><td>Disponibilidad</td></tr>
+	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Componente externo o interno</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Caida del componente.</td></tr>
+	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Informar al operador de la caida, y levantar servicio alterno para guardar la informacion de navegacion en un repositorio temporal. Al solucionarse el inconveniente se realiza una sincronizacion de datos entre el repositorio temporal y el principal.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Los datos guardados en el modulo de captura de informacion deben ser iguales a los movimientos del usuario en los sitios web.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>El objetivo del sistema es capturar los hábitos de navegación de los usuarios dentro de un sitio aun cuando exista algun fallo. Cuando exista fallos en algun componente o servidor, el sistema debe ser capaz de detectar el problema y bajar el servicio normal de captura de navegacion y luego levantar un servicio alterno para el guardado de la informacion de navegacion en un repositorio alterno.</td></tr>
+	<tr><td><b>Importancia</b></td><td>High</td></tr>
+	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
+</table>
+
+<table>
+	<tr><td colspan="2"><b>Escenario </b>QAS006</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Cuando se captura información de navegación del usuario, se debe analizar esta información para determinar que información de interes se le presenta al usuario en su navegación. Debe hacerse en menos de 1 segundo.</td></tr>
+	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
+	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Captura de información</td></tr>
+	<tr><td><b>Estímulo</b></td><td>Consulta de productos, Agregar productos al carrito, Compra de productos.</td></tr>
+	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
+	<tr><td><b>Artefacto</b></td><td>Componente de analisis de información</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Construir con la información de navegación capturada la información de interes para el usuario que esta navegando.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Este análisis se debe realiar en menos de 1 segundo de tal forma que para el siguiente paso de navegación del usuario se pueda ir presentando la información de instares obtenida</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interés de su navegación lo antes posible para estimular la posible venta del sitio.</td></tr>
+	<tr><td><b>Importancia</b></td><td>High</td></tr>
+	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
+</table>
+
+<table>
 	<tr><td colspan="2"><b>Escenario </b>QAS007</td></tr>
 	<tr><td colspan="2"><b>Descripción: </b>Cuando se captura información de navegación del usuario, se debe analizar esta información para determinar que información de interes se le presenta al usuario en su navegación. Debe hacerse en menos de 1 segundo.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
