@@ -1,6 +1,6 @@
 # Requisitos funcionales
 
-Las siguientes historias de usuario se obtuvieron del análisis de las actividades concernientes al reléase 1 y 2 especificados en el Visual Story Map mencionado en la sección 2 y además, están relacionadas con las decisiones de diseño arquitectónico del proyecto.
+Las siguientes historias de usuario se obtuvieron del análisis de las actividades concernientes al release 1 y 2 especificados en el Visual Story Map mencionado en la sección 2 y además, están relacionadas con las decisiones de diseño arquitectónico del proyecto.
 
 Las historias de usuario HU001, HU002 y HU003 están relacionadas con el almacenamiento de la información del comportamiento del usuario. En este punto se debe definir el o los repositorios a ser utilizados para guardar la información, ya sean bases de datos relacionales como Oracle o SQL Server o no relaciones (NoSQL) como MongoDB o CouchDB.
 
