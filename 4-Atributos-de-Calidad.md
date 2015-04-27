@@ -84,15 +84,15 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS006</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>Cuando se captura información de navegación del usuario, se debe analizar esta información para determinar que información de interes se le presenta al usuario en su navegación. Debe hacerse en menos de 1 segundo.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>XXXX.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Captura de información</td></tr>
 	<tr><td><b>Estímulo</b></td><td>Consulta de productos, Agregar productos al carrito, Compra de productos.</td></tr>
 	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de analisis de información</td></tr>
-	<tr><td><b>Respuesta</b></td><td>Construir con la información de navegación capturada la información de interes para el usuario que esta navegando.</td></tr>
-	<tr><td><b>Medida de la Respuesta</b></td><td>Este análisis se debe realiar en menos de 1 segundo de tal forma que para el siguiente paso de navegación del usuario se pueda ir presentando la información de instares obtenida</td></tr>
+	<tr><td><b>Respuesta</b></td><td>XXX.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>XXX</td></tr>
 	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interés de su navegación lo antes posible para estimular la posible venta del sitio.</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
@@ -108,7 +108,7 @@ Para el desarrollo del proyecto se definieron nueve (9) escenarios de atributos 
 	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de analisis de información</td></tr>
 	<tr><td><b>Respuesta</b></td><td>Construir con la información de navegación capturada la información de interes para el usuario que esta navegando.</td></tr>
-	<tr><td><b>Medida de la Respuesta</b></td><td>Este análisis se debe realiar en menos de 1 segundo de tal forma que para el siguiente paso de navegación del usuario se pueda ir presentando la información de instares obtenida</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Este análisis se debe realiar en menos de 1 segundo de tal forma que para el siguiente paso de navegación del usuario se pueda ir presentando la información de instares obtenida.</td></tr>
 	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interés de su navegación lo antes posible para estimular la posible venta del sitio.</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
