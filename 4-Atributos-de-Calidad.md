@@ -43,7 +43,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS006</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>Cada sitio al cual se le vaya a instalar el com.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Solo se puede instalar el componente de navegacion en sitios registrados.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Seguridad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Sitio no autorizado</td></tr>
