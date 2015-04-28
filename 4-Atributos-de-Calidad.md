@@ -27,23 +27,23 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS005</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>En caso de que exista una falla en la recolección de los datos de navegación el sistema debe ser capaz de detectar la falla y levantar un servicio alterno para guardar la información de la navegación del usuario.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>En caso de que exista una falla en la recolección de los datos de navegación el sistema debe ser capaz de detectar la falla y guardar la informacion de la navegacion en menos de 1 minuto.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Disponibilidad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Componente externo o interno</td></tr>
 	<tr><td><b>Estímulo</b></td><td>Caida del componente.</td></tr>
 	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
-	<tr><td><b>Respuesta</b></td><td>Informar al operador de la caida, y levantar servicio alterno para guardar la informacion de navegacion en un repositorio temporal. Al solucionarse el inconveniente se realiza una sincronizacion de datos entre el repositorio temporal y el principal.</td></tr>
-	<tr><td><b>Medida de la Respuesta</b></td><td>Los datos guardados en el modulo de captura de informacion deben ser iguales a los movimientos del usuario en los sitios web.</td></tr>
-	<tr><td colspan="2"><b>Justificación: </b>El objetivo del sistema es capturar los hábitos de navegación de los usuarios dentro de un sitio aun cuando exista algun fallo. Cuando exista fallos en algun componente o servidor, el sistema debe ser capaz de detectar el problema y bajar el servicio normal de captura de navegacion y luego levantar un servicio alterno para el guardado de la informacion de navegacion en un repositorio alterno.</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Informar al operador de la caida, y guardar la informacion de navegacion.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Detectar la falla y guardar la informacion de navegacion en menos de 1 minuto.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>El objetivo del sistema es capturar los hábitos de navegación de los usuarios dentro de un sitio aun cuando exista algun fallo. Cuando exista fallos en algun componente o servidor, el sistema debe ser capaz de detectar el problema y poder resolver el inconveniente y guardar la informacion de navegacion en menos de 1 minuto.</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
 </table>
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS006</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>Cuando un usuario navega en un sitio y se envia la informacion de la navegacion a la central, se debe validar que el sitio este registrado y que el identificador si corresponda al sitio.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Cada sitio al cual se le vaya a instalar el com.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Seguridad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Sitio no autorizado</td></tr>
