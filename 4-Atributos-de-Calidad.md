@@ -59,7 +59,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS007</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>Cuando se captura información de navegación del usuario, se debe analizar esta información para determinar que información de interes se le presenta al usuario en su navegación. Debe hacerse en menos de 1 segundo.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Cuando se captura información de navegación del usuario, se le debe analizar para determinar que información de interés presentar al usuario en el sitio. Debe hacerse en menos de 1 segundo.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Captura de información</td></tr>
