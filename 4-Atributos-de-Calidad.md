@@ -43,7 +43,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS006</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>Solo se puede instalar el componente de navegacion en sitios registrados.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Se debe autenticar un sitio antes de instalar el componente de navegacion.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Seguridad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Sitio no autorizado</td></tr>
@@ -52,7 +52,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
 	<tr><td><b>Respuesta</b></td><td>Bloquear el acceso a los servicios desde sitios no autorizados.</td></tr>
 	<tr><td><b>Medida de la Respuesta</b></td><td>Debe existir 0 registros de navegación de sitios diferentes a los registrados.</td></tr>
-	<tr><td colspan="2"><b>Justificación: </b>Es importante que el sistema valide que solo se tenga acceso a los servicios desde sitios registrados, y que no se pueda suplantar los sitios, a traves de la validacion del identificador que se envia en el script. Esto permite entregar a los sitios informacion veraz de la navegacion del usuario..</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>Es importante que el sistema valide que solo se tenga acceso a los servicios desde sitios registrados, y que no se pueda suplantar los sitios. Esto permite entregar a los sitios informacion veraz de la navegacion del usuario..</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
 </table>
