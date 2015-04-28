@@ -90,7 +90,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 </table>
 
 <table>
-	<tr><td colspan="2"><b>Escenario </b>QAS009 <<Pendiente realizar corrección>></td></tr>
+	<tr><td colspan="2"><b>Escenario </b>QAS009 <<<Pendiente realizar corrección>>></td></tr>
 	<tr><td colspan="2"><b>Descripción: </b>Cuando se tenga información de interés para mostrar a un usuario en el sitio web, se debe utilizar la plantilla que se haya definido con el administrador del sitio web y se debe visualizar donde se estableció y cumpliendo con los criterios de filtros de la información que se hayan definido (Productos nuevos, vistos por otros usuarios, mas vendidos, etc).</td></tr>
 	<tr><td><b>Afecta</b></td><td>Usabilidad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
