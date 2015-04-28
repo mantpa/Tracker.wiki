@@ -11,7 +11,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS004</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>El administrador del sitio realiza la instalación del componente de captura a través de la inserción de un script en los encabezados del sitio web.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>El componente de captura de navegacion debe ser portable a cualquier sitio web.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Portabilidad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Administrador del sitio web</td></tr>
