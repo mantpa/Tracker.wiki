@@ -67,7 +67,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de analisis de información</td></tr>
 	<tr><td><b>Respuesta</b></td><td>Construir con la información de navegación capturada la información de interes para el usuario que esta navegando.</td></tr>
-	<tr><td><b>Medida de la Respuesta</b></td><td>Este análisis se debe realiar en menos de 1 segundo de tal forma que para el siguiente paso de navegación del usuario se pueda ir presentando la información de instares obtenida.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Este análisis se debe realizar en menos de 1 segundo de tal forma que para el siguiente paso de navegación del usuario se pueda ir presentando la información de interés obtenida.</td></tr>
 	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interés de su navegación lo antes posible para estimular la posible venta del sitio.</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
