@@ -74,17 +74,17 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 </table>
 
 <table>
-	<tr><td colspan="2"><b>Escenario </b>QAS008  |||Pendiente realizar corrección||| </td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>Cuando se tenga información de interés para mostrar a un usuario en el sitio web, se debe utilizar la plantilla que se haya definido con el administrador del sitio web y se debe visualizar donde se estableció y cumpliendo con los criterios de filtros de la información que se hayan definido (Productos nuevos, vistos por otros usuarios, mas vendidos, etc).</td></tr>
+	<tr><td colspan="2"><b>Escenario </b>QAS008</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Cuando se tenga información de interés para mostrar a un usuario en el sitio web, se debe utilizar la plantilla que se haya definido con el administrador del sitio de E-Commerce y se debe visualizar donde se estableció y cumpliendo con los criterios de filtros de la información que se hayan definido (Productos nuevos, vistos por otros usuarios, más vendidos, etc) sin afectar la estructura y correcta disposición del sitio E-Commerce.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Usabilidad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Navegación de usuarios del sitio</td></tr>
 	<tr><td><b>Estímulo</b></td><td>Resultado de información para mostrar en la página que navega el usuario</td></tr>
 	<tr><td><b>Entorno</b></td><td>"Operación normal"</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de visualización de información de interés al usuario en el sitio web.</td></tr>
-	<tr><td><b>Respuesta</b></td><td>Debe utilizarse la plantilla de presentación de los productos que se haya indicado por el administrador del sitio, se debe mostrar en el lugar indicado por el administrador.</td></tr>
-	<tr><td><b>Medida de la Respuesta</b></td><td>Se debe pintar esta información junto con el resto de la información de la pagina sin afectar la navegación del usuario ni la presentación de la página.</td></tr>
-	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le presente la información de interes que corresponda con la pagina que esta visualizando y que esta cumpla con los criterios predefinidos por el administrador del sistema, tanto de tipo de información como de plantillas y posición dentro de la pagina donde se deben mostrar. Esto con el propósito de estimular a posibles ventas en el sitio.</td></tr>
+	<tr><td><b>Respuesta</b></td><td>Debe utilizarse la plantilla de presentación de los productos que se haya indicado por el administrador del sitio E-Commerce, se debe mostrar en el lugar indicado por el administrador.</td></tr>
+	<tr><td><b>Medida de la Respuesta</b></td><td>Haciendo uso de la plantilla de presentación definida por el administrador del sitio de E-Commerce, se debe presentar la información de interés al usuario, sin afectar la correcta disposición del sitio de E-Commerce.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le presente la información de interés que corresponda con la página que está visualizando y que esta cumpla con los criterios predefinidos por el administrador del sitio E-Commerce, tanto de tipo de información como de plantillas, ubicación y disposición dentro de la página donde se debe mostrar. Esto con el propósito de estimular a posibles ventas en el sitio. Además, el uso de la plantilla de presentación dentro de la página visitada no debe afectar la disposición de la información a presentar, es decir, no debe afectar la estructura y el diseño que posee para su visualización.</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>Medium</td></tr>
 </table>
