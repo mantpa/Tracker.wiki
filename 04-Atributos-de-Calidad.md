@@ -14,13 +14,13 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 	<tr><td colspan="2"><b>Descripción: </b>El script del componente de captura de navegación debe ser portable a cualquier sitio web y fácil de instalar, esto no debe tomar más de 3 pasos.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Portabilidad</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
-	<tr><td><b>Origen del Estímulo</b></td><td>Administrador del sitio web de E-commerce</td></tr>
+	<tr><td><b>Origen del Estímulo</b></td><td>Utilización del script de componente de rastreo en sitio web de E-commerce</td></tr>
 	<tr><td><b>Estímulo</b></td><td>Inserción del script del componente de rastreo en el sitio web.</td></tr>
-	<tr><td><b>Entorno</b></td><td>Tiempo de Ejecución</td></tr>
+	<tr><td><b>Entorno</b></td><td>Tiempo de configuración del sitio web de E-commerce</td></tr>
 	<tr><td><b>Artefacto</b></td><td>Componente de captura</td></tr>
 	<tr><td><b>Respuesta</b></td><td>El sistema debe ofrecer al usuario las guías para poder instalar el componente en el sitio de E-commerce.</td></tr>
 	<tr><td><b>Medida de la Respuesta</b></td><td>El administrador del sitio de E-commerce puede finalizar la acción en 3 pasos.</td></tr>
-	<tr><td colspan="2"><b>Justificación: </b>El objetivo del script del componente de captura es poder instalarse en cualquier sitio web no importando la tecnología o los frameworks utilizados para crearlo, además de que sea un proceso fácil y corto de realizar.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>El objetivo del script del componente de captura es poder instalarse en cualquier sitio web no importando la tecnología o los frameworks con que estén construidos, además de que sea un proceso fácil y corto de realizar.</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
 </table>
