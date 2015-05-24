@@ -59,7 +59,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 
 <table>
 	<tr><td colspan="2"><b>Escenario </b>QAS007</td></tr>
-	<tr><td colspan="2"><b>Descripción: </b>Cuando se captura información de navegación del usuario, se le debe analizar para determinar que información de interés presentar al usuario en el sitio. Debe hacerse en menos de 1 segundo.</td></tr>
+	<tr><td colspan="2"><b>Descripción: </b>Cuando se captura información de navegación del usuario, se le debe analizar para determinar qué información de interés presentar al usuario en el sitio. Debe hacerse en menos de 1 segundo y que la información analizada no tenga más de 1 mes de antigüedad y que no supere los 1000 registros.</td></tr>
 	<tr><td><b>Afecta</b></td><td>Performance</td></tr>
 	<tr><td colspan="2"><b>Validación del escenario</b></td></tr>
 	<tr><td><b>Origen del Estímulo</b></td><td>Captura de información</td></tr>
@@ -68,7 +68,7 @@ Alta concurrencia de usuarios</td></tr><tr><td><b>Artefacto</b></td><td>Componen
 	<tr><td><b>Artefacto</b></td><td>Componente de analisis de información</td></tr>
 	<tr><td><b>Respuesta</b></td><td>Construir con la información de navegación capturada la información de interes para el usuario que esta navegando.</td></tr>
 	<tr><td><b>Medida de la Respuesta</b></td><td>Este análisis se debe realizar en menos de 1 segundo de tal forma que para el siguiente paso de navegación del usuario se pueda ir presentando la información de interés obtenida.</td></tr>
-	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interés de su navegación lo antes posible para estimular la posible venta del sitio.</td></tr>
+	<tr><td colspan="2"><b>Justificación: </b>Es importante que al usuario se le pueda entregar información de interés de su navegación lo antes posible para estimular la posible venta del sitio. Esta información debe ser lo más reciente posible.</td></tr>
 	<tr><td><b>Importancia</b></td><td>High</td></tr>
 	<tr><td><b>Dif. Técnica</b></td><td>High</td></tr>
 </table>
