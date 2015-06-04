@@ -1,1 +1,0 @@
-En esta Wiki se presenta la arquitectura propuesta para el desarrollo de "Tracker".
